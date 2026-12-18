@@ -1,0 +1,20 @@
+# 1. Bí mật: lộ là mất tài khoản
+.env
+
+# 2. Môi trường ảo: nặng, và người khác tự tạo lại bằng `uv sync`
+.venv/
+
+# 3. Cache: Python và các công cụ tự sinh ra khi chạy
+__pycache__/
+*.pyc
+.ruff_cache/
+.ipynb_checkpoints/
+
+# 4. Dữ liệu gốc: tải lại được bằng code
+data/raw/
+
+# 5. Checkpoint model: hàng trăm MB, train lại được
+models/
+
+# 6. File rác của macOS
+.DS_Store
