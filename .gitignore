@@ -18,3 +18,5 @@ models/
 
 # 6. File rác của macOS
 .DS_Store
+
+*.pdf
